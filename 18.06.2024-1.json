@@ -1,0 +1,25 @@
+{
+    "name": "Raymond Hughes",
+    "age": 78,
+    "address": {
+        "street": "Brandon Glen",
+        "city": "Davidside",
+        "state": "Rhode Island",
+        "zip": "69414"
+    },
+    "contact": {
+        "phone": "(516)203-0636",
+        "servicePhone": "800673305"
+    },
+    "birthday": "1947-23-11",
+    "ip": "118.40.221.235",
+    "foo": "bar",
+    "profile": {
+        "about": "Prove let east usually evening factor. Ago state general notice glass investment sea.\nHowever medical painting with. Mean decision case dog later put buy.",
+        "bio": "Summer bring director both. City security involve rock notice. Capital exactly base just executive economic century."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
