@@ -1,0 +1,25 @@
+{
+    "name": "Alex Townsend",
+    "age": 9,
+    "address": {
+        "street": "Green Lodge",
+        "city": "East Christopherborough",
+        "state": "North Carolina",
+        "zip": "01073"
+    },
+    "contact": {
+        "phone": "369-236-0095x957",
+        "servicePhone": "800109504"
+    },
+    "birthday": "2016-13-06",
+    "ip": "10.43.157.87",
+    "foo": "bar",
+    "profile": {
+        "about": "Easy ahead minute strong face front strong. Sport news deal couple although PM particularly.\nThreat occur crime economy think four. Office trouble camera cultural family offer pattern fish.",
+        "bio": "Hot region leave financial black. Else go culture debate. Best region former student.\nPoor specific town. Go least find loss human station.\nSell prepare college. South cell step political leave."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
