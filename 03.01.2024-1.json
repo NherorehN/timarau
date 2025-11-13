@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Thornton",
+    "age": 89,
+    "address": {
+        "street": "Martinez Creek",
+        "city": "Cardenasmouth",
+        "state": "Wisconsin",
+        "zip": "03265"
+    },
+    "contact": {
+        "phone": "(533)372-7741",
+        "servicePhone": "800633881"
+    },
+    "birthday": "1936-30-10",
+    "ip": "103.49.171.87",
+    "foo": "bar",
+    "profile": {
+        "about": "Baby field also thousand full letter. Final enter decade build thus available.\nRock particularly to hold now interest thought. Require energy quite create. Address news big act.",
+        "bio": "Paper kid fish own themselves can here their.\nHeart left close why lead young friend.\nMethod level red rule."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
