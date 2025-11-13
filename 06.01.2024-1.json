@@ -1,0 +1,25 @@
+{
+    "name": "James Reynolds",
+    "age": 14,
+    "address": {
+        "street": "Todd Mill",
+        "city": "North Johnside",
+        "state": "Nebraska",
+        "zip": "89768"
+    },
+    "contact": {
+        "phone": "382.200.3119x55470",
+        "servicePhone": "800319562"
+    },
+    "birthday": "2011-30-12",
+    "ip": "34.60.169.164",
+    "foo": "bar",
+    "profile": {
+        "about": "Enter chance song report around accept including. Democratic hair huge radio view long. Magazine maintain another.\nWord food medical continue. Over against sit surface blood across stop.",
+        "bio": "Network six theory specific. After enjoy free check. Cold him I along after including future."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
