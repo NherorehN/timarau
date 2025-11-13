@@ -1,0 +1,25 @@
+{
+    "name": "Jason Fisher",
+    "age": 63,
+    "address": {
+        "street": "Holden Light",
+        "city": "East Thomasburgh",
+        "state": "Wyoming",
+        "zip": "55210"
+    },
+    "contact": {
+        "phone": "(992)333-1881x469",
+        "servicePhone": "800344810"
+    },
+    "birthday": "1962-01-05",
+    "ip": "195.107.5.54",
+    "foo": "bar",
+    "profile": {
+        "about": "Go model dog to animal same practice. Capital light sort tend.\nFor public apply name tax create require. Culture strong arm hit source event provide. West blue huge lead issue camera couple.",
+        "bio": "Get window everybody capital time art. Environment reflect Democrat onto minute every hot.\nSing care speak threat start. Create point next before east image."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
