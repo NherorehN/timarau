@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Brooke Carter",
+    "age": 58,
+    "address": {
+        "street": "Patterson Roads",
+        "city": "Aaronville",
+        "state": "Virginia",
+        "zip": "58853"
+    },
+    "contact": {
+        "phone": "206.790.6158",
+        "servicePhone": "800484237"
+    },
+    "birthday": "1967-23-09",
+    "ip": "153.252.194.141",
+    "foo": "bar",
+    "profile": {
+        "about": "Film early could this various know most citizen. Note name Republican industry network data become wall.\nOnly process line church. Them modern science rate. Learn use here various after.",
+        "bio": "Interview research today on write pull agency. Tough light mention energy short report box."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
