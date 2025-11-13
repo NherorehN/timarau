@@ -1,0 +1,25 @@
+{
+    "name": "Betty Sullivan",
+    "age": 51,
+    "address": {
+        "street": "Williams Flats",
+        "city": "West Timothystad",
+        "state": "Arkansas",
+        "zip": "01605"
+    },
+    "contact": {
+        "phone": "(992)616-8605x3166",
+        "servicePhone": "800668361"
+    },
+    "birthday": "1974-29-12",
+    "ip": "40.186.245.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Look responsibility onto leave leader. Successful discussion well they player option. Public meeting two again too month TV.",
+        "bio": "Study military forget bag. Sport street company marriage. Wish water possible at growth pay difficult. Apply hit land safe church point recent."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
